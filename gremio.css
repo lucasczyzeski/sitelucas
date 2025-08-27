@@ -1,0 +1,219 @@
+body{
+  background-color: rgb(223, 234, 255);
+  
+}
+
+.logo img{
+  width: 70%;
+  cursor: pointer;
+}
+
+.mae{
+    display: flex;
+}
+
+.menu li{
+  display: inline;
+  font-size: x-large;
+  font-style: Monospace;
+  
+}
+
+menu a{
+  cursor: pointer;
+}
+
+.menu{
+  background-color: lab(63.66% 4.91 -30.96);
+  font-family: Impact;
+  text-align: justify;
+  width: 90%;
+  padding-top: 2%;
+  
+}
+
+h1{
+  text-align: center;
+  font-weight: bold;
+  font-family: 'Times New Roman';
+  color: rgb(25, 70, 167);
+}
+
+h2{
+  font-family: monospace;
+  border: solid 1px rgb(204, 204, 255);
+  text-align: justify;
+}
+
+.menu{
+  text-align: center;
+
+}
+
+.capa img{
+ width: 100%;
+ height: 520px;
+}
+
+.logo{
+  background-color: lab(63.66% 4.91 -30.96);
+  width: 10%;
+}
+
+.comentarios {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border: 1px solid #ccc;
+}
+.comentarios p {
+  margin-bottom: 10px;
+}
+ 
+
+.rodape {
+  background-color: #333;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  
+}
+
+
+a {
+  text-decoration: none;
+  color: #1719ad;
+}
+a:hover {
+  color: #c00;
+}
+
+.noticia {
+  text-align: center;
+  font-size: 36px;
+  font-weight: bold;
+  font-family: Verdana;
+  color: #000000;
+}
+
+.contato {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 400px;
+}
+.contato input, .contato textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+.contato button {
+  padding: 10px;
+  background-color: #333;
+  color: white;
+  border: none;
+}
+
+.icon img{
+  width: 100px;
+  border: solid 1px rgb(255, 255, 255);
+}
+
+
+.aviso {
+  background-color: rgb(221, 221, 221);
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.galeria {
+  display: flex;
+  gap: 10px;
+}
+.galeria img {
+  width: 15%;
+}
+
+.yellow{color: #ffd000;
+  font-family: Segoe UI;
+  border: solid 1px rgb(0, 0, 0);
+}
+
+.margimtop{margin-bottom: 10%;}
+
+.margim5{margin-bottom: 5%;}
+
+@media (max-width: 768px){
+  .mae{
+    display: block;
+  }
+
+    .logo{
+      width: 100%;
+      margin-bottom: 0;
+      margin-right: 5%;
+      padding-right: 10%;      
+      padding-left: 7%;
+       
+    }
+    
+    .menu li{
+      display: flex;
+      padding-left: 28%;
+
+      
+    }
+
+    .menu{
+      padding-left: 10%;
+      padding-top: 0;
+      padding-bottom: 0;
+      border: solid 1px #1719ad;
+      margin-bottom: 100%;
+      
+    }
+
+    .capa{
+    display: none;
+    
+    }
+
+    h1{
+      font-size: 230%;
+    }
+    h2{
+      font-size: 190%;
+    }
+
+    h3{
+      font-size: 150%;
+    }
+
+    img{
+      width: 100%;
+    }
+
+    .rodape{
+      display: block;
+    
+    }
+
+    .galeria img{
+      width: 18%;
+
+    }
+
+      .jogos{
+        
+        width: 100%;
+      }
+
+      iframe{
+        width: 100%;
+      }
+
+      .noticias{
+        
+      }
+   
+}
